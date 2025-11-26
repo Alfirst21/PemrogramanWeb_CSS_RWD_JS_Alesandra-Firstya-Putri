@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Pencemaran Lingkungan</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Gaya khusus untuk halaman gambar */
+        #gallery {
+            display: grid;
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .image-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            background-color: white;
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 75%; 
+            display: block;
+            object-fit: cover; 
+        }
+
+        .image-card p {
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--primary-color);
+            align-items: center; /* Pusatkan teks secara vertikal */
+            justify-content: center; /* Pusatkan teks secara horizontal */
+        }
+
+        /* Responsif Web Design */
+        /* Desktop (≥992px): 3 kolom */
+        @media (min-width: 992px) {
+            #gallery {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Tablet (600-992px): 2 kolom */
+        @media (min-width: 600px) and (max-width: 991px) {
+            #gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile (≤600px): 1 kolom */
+        @media (max-width: 599px) {
+            #gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        #back-button-container {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header id="identity">
+        <h1>GALERI PENCEMARAN LINGKUNGAN</h1>
+        <h2>Ilustrasi 7 Masalah Utama</h2>
+    </header>
+
+    <div id="gallery">
+        <div class="image-card">
+            <img src="asset/rusaknya ekosistem laut.jpg" alt="Rusaknya Ekosistem Laut"> 
+            <p>1. Rusaknya Ekosistem Laut</p>
+        </div>
+
+        <div class="image-card">
+            <img src="asset/pencemaran suara.jpg" alt="Pencemaran Suara">
+            <p>2. Pencemaran Suara</p>
+        </div>
+        
+        <div class="image-card">
+            <img src="asset/bangunan kumuh.jpg" alt="Bangunan Liar dan Kumuh">
+            <p>3. Bangunan Liar dan Kumuh</p>
+        </div>
+
+        <div class="image-card">
+            <img src="asset/polusi mikroplastik.jpg" alt="Polusi Mikroplastik">
+            <p>4. Polusi Mikroplastik</p>
+        </div>
+
+        <div class="image-card">
+            <img src="asset/pencemaran tanah.webp" alt="Pencemaran Air Tanah">
+            <p>5. Pencemaran Air Tanah</p>
+        </div>
+
+        <div class="image-card">
+            <img src="asset/beruang kutub.jpg" alt="Pemanasan Global">
+            <p>6. Pemanasan Global</p>
+        </div>
+
+        <div class="image-card">
+            <img src="asset/city light.jpg" alt="Polusi Cahaya">
+            <p>7. Polusi Cahaya</p>
+        </div>
+
+    <div id="back-button-container">
+        <button onclick="window.history.back()">Kembali ke Halaman Sebelumnya</button>
+    </div>
+</body>
+</html>
